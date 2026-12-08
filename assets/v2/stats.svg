@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320">
+<title>GitHub Statistics - AUSIIU</title>
+<style>
+text{font-family:Consolas,Menlo,monospace}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+.live{animation:pulse 2s infinite}
+.metric{animation:reveal 1.5s ease-out both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+<path d="M32 0H0V32" fill="none" stroke="#00d9ff" stroke-opacity=".06"/>
+</pattern>
+</defs>
+<rect x="12" width="856" height="320" fill="#03040a" stroke="#00d9ff"/>
+<rect x="12" width="856" height="320" fill="url(#grid)"/>
+<text x="48" y="40" font-size="22" font-weight="bold" fill="#f0fbff"><tspan fill="#00d9ff">~/</tspan>stats</text>
+<text x="832" y="40" text-anchor="end" font-size="12" fill="#8b949e">// 01</text>
+<path d="M48 55H832" stroke="#00d9ff" opacity=".3"/>
+
+<g fill="#0a111c" stroke="#164353">
+<rect x="48" y="76" width="382" height="76" rx="4"/>
+<rect x="450" y="76" width="382" height="76" rx="4"/>
+<rect x="48" y="166" width="382" height="76" rx="4"/>
+<rect x="450" y="166" width="382" height="76" rx="4"/>
+</g>
+
+<g class="metric" font-size="30" font-weight="bold" fill="#00d9ff">
+<text x="66" y="112">01</text>
+<text x="468" y="112">00</text>
+<text x="66" y="202">00</text>
+<text x="468" y="202">02</text>
+</g>
+
+<g font-size="12" fill="#8b949e">
+<text x="66" y="136">PUBLIC REPOSITORIES</text>
+<text x="468" y="136">TOTAL STARS</text>
+<text x="66" y="226">FOLLOWERS</text>
+<text x="468" y="226">FOLLOWING</text>
+</g>
+
+<path d="M48 260H832" stroke="#00d9ff" opacity=".3"/>
+<circle class="live" cx="53" cy="284" r="4" fill="#3fb950"/>
+<text x="68" y="288" font-size="12" fill="#3fb950">SOURCE: GITHUB API</text>
+<text x="832" y="288" text-anchor="end" font-size="12" fill="#8b949e">MEMBER SINCE NOV 2024</text>
+</svg>
